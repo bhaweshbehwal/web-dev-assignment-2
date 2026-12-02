@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 88%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 27px 0 5px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+}
+
+
+header {
+    background-color: #0755b5;
+    color: white;
+    text-align: center;
+    padding: 8px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+nav {
+    margin-top: 3px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    margin: 0 5px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+
+section {
+    text-align: center;
+    padding: 10px 15px 18px;
+    border-bottom: 1px solid #aaa;
+}
+
+section h2 {
+    font-size: 15px;
+    margin: 0 0 12px;
+}
+
+
+#about img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+#about p {
+    font-size: 9px;
+    margin: 0;
+}
+
+
+table {
+    width: 50%;
+    max-width: 310px;
+    margin: auto;
+    border-collapse: collapse;
+    font-size: 9px;
+}
+
+th,
+td {
+    border: 1px solid #1764c0;
+    padding: 5px;
+}
+
+th {
+    background-color: #0755b5;
+    color: white;
+}
+
+
+
+article {
+    background-color: white;
+    width: 50%;
+    max-width: 320px;
+    margin: 6px auto;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+article h3 {
+    font-size: 10px;
+    margin: 0 0 8px;
+}
+
+article p {
+    font-size: 8px;
+    margin: 0;
+}
+
+
+form {
+    width: 50%;
+    max-width: 310px;
+    margin: auto;
+    border: 1px solid #1764c0;
+}
+
+form div {
+    display: flex;
+    border-bottom: 1px solid #1764c0;
+}
+
+label {
+    width: 30%;
+    padding: 6px;
+    font-size: 8px;
+    border-right: 1px solid #1764c0;
+}
+
+input,
+textarea {
+    width: 70%;
+    margin: 4px;
+    font-size: 8px;
+    padding: 3px;
+}
+
+textarea {
+    height: 25px;
+    resize: none;
+}
+
+button {
+    background-color: #0755b5;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    width: 100px;
+    padding: 5px;
+    margin: 5px;
+    font-size: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #003d85;
+}
+
+
+
+footer {
+    background-color: #0755b5;
+    height: 5px;
+    position: relative;
+}
+
+footer a {
+    position: absolute;
+    right: 10px;
+    bottom: 7px;
+    background-color: #0755b5;
+    color: white;
+    padding: 6px 15px;
+    text-decoration: none;
+    font-size: 8px;
+    border-radius: 2px;
+}
